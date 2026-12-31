@@ -1,0 +1,28 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// Equus caballus (Colonial Stock Horse 1834) (equus-caballus-colonial-1834) — quadruped runtime actuation contract
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn on_tick(gait_phase: f64, speed_ms: f64, graze_ratio: f64) {
+    let s = clamp(speed_ms / 8.0, 0.0, 1.0);
+    let g = clamp(graze_ratio, 0.0, 1.0);
+    return {
+        taxon_iri: "https://ns.civics.au/entity/taxa/equus-caballus-colonial-1834",
+        stride_leg_rad: s * 0.44 * math.sin(gait_phase),
+        neck_graze_pitch_rad: g * 0.58,
+        tail_swish_rad: 0.28 * math.sin(gait_phase * 0.6)
+    };
+}
+
+let entity_iri = "https://ns.civics.au/entity/taxa/equus-caballus-colonial-1834";
+let sample_state = on_tick(0.6, 1.2, 0.4);
+let dispatch_res = capability.invoke("fauna.quadruped_gait_step", {
+    entity: entity_iri,
+    schema: "https://ns.civics.au/schema/q42#ActuationDispatch",
+    state: sample_state
+});

@@ -1,0 +1,13 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
+
+taxon:equus-caballus-colonial-1834-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Equus caballus (Colonial Stock Horse 1834) Package Index"@en ;
+    dct:subject taxon:equus-caballus-colonial-1834 ;
+    q42:bundlePath "dist/equus-caballus-colonial-1834.hmc" ;
+    q42:primaryContainer "dist/equus-caballus-colonial-1834-pbr.10d" ;
+    q42:impostorAtlas "dist/equus-caballus-colonial-1834.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .
