@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 4055360,
-    "path": "\\\\?\\C:\\github\\eco-intent\\equus-caballus-colonial-1834\\dist\\equus-caballus-colonial-1834-pbr.10d",
+    "path": "equus-caballus-colonial-1834/dist/equus-caballus-colonial-1834-pbr.10d",
     "sha256": "7bd7e991983c314d41c12afe888ceeebb7232dbfb1b22aab8aa2250df0ebe7b7"
   },
   "textures": {
     "asset_key": "outputs/equus-caballus-colonial-1834-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\equus-caballus-colonial-1834\\dist\\equus-caballus-colonial-1834.hmc",
+    "hmc_path": "equus-caballus-colonial-1834/dist/equus-caballus-colonial-1834.hmc",
     "hmc_sha256": "7b6cf864e04e7f92b8c26bfe7508979e91bb3b2e4ee72f6d70698d61bbdb613a",
     "requested": 1,
     "resident": 1
